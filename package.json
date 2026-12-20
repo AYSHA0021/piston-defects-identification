@@ -1,0 +1,33 @@
+{
+  "name": "metal-rod-analyzer",
+  "version": "1.0.0",
+  "description": "Desktop AI application for metal rod dimensional measurement and defect detection",
+  "main": "frontend/electron.js",
+  "scripts": {
+    "setup": "npm run setup:frontend && npm run setup:backend",
+    "setup:frontend": "cd frontend && npm install",
+    "setup:backend": "cd backend && pip install -r requirements.txt",
+    "dev": "concurrently \"npm run backend:dev\" \"npm run frontend:dev\"",
+    "backend:dev": "cd backend && python main.py",
+    "frontend:dev": "cd frontend && npm run electron:dev",
+    "build": "cd frontend && npm run build",
+    "package": "cd frontend && npm run electron:pack",
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "electron",
+    "python",
+    "opencv",
+    "yolo",
+    "metal-analysis",
+    "dimensional-measurement"
+  ],
+  "author": "Aysha",
+  "license": "MIT",
+  "dependencies": {
+    "electron": "^39.0.0"
+  }
+}
