@@ -14,6 +14,10 @@
 
 🏆 **Top 10 of 187 teams — 7th place, AI Wrapper Competition, Indus AI Week 2026**
 
+<img src="assets/dashboard_demo.gif" width="90%" alt="Factory dashboard prototype walkthrough">
+
+<sub>Factory dashboard prototype (Figma): live preview → camera capture → latest results → inspection log → defect details.</sub>
+
 </div>
 
 ---
@@ -95,10 +99,7 @@ flowchart LR
 | 🗂️ History | Every past result from SQLite, with stats and delete |
 | ⚙️ Settings | ROI, window size, confidence and NMS thresholds |
 
-<p align="center">
-  <img src="assets/dashboard_prototype.png" width="75%" alt="Factory dashboard prototype">
-  <br><em>Factory dashboard prototype (Figma): live preview and latest pass / fail results.</em>
-</p>
+<sub>The factory dashboard prototype is shown in the demo at the top of this page.</sub>
 
 ---
 
