@@ -187,6 +187,6 @@ python measurement/dimensional_measurement.py --calib reference.jpg --test rod.j
 
 ## 👩‍💻 Author
 
-**Aysha Nazir** — Founder, Vision Nexus · AI Engineer
+**Aysha** — Founder, Vision Nexus · AI Engineer
 
 [LinkedIn](https://www.linkedin.com/in/aysha-nazir-1bab46265/) · [GitHub](https://github.com/AYSHA0021)
