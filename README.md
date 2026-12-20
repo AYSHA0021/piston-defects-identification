@@ -1,8 +1,8 @@
 <div align="center">
 
-# 🔍 Vision Nexus — AI Eyes for Every Metal Rod
+# 🔍 Piston Defects Identification for Quality Control in Automotive Manufacturing
 
-**Offline desktop app that measures a metal rod's size and finds rust defects from one photo.**
+**by Vision Nexus · Offline desktop app that measures a piston rod's size and finds rust defects from one photo.**
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-4.8-5C3EE8?logo=opencv&logoColor=white)
@@ -28,7 +28,7 @@
 
 ## ❗ The problem
 
-In many auto-parts factories, metal rods and shafts are still checked **by hand gauge and by eye**.
+In many auto-parts factories, piston rods and shafts are still checked **by hand gauge and by eye**.
 
 - Tired eyes miss small rust spots and surface defects.
 - One bad rod can get a **whole batch rejected** by the customer.
@@ -76,12 +76,12 @@ flowchart LR
 
 ### 2 · Rust / defect detection (YOLOv9)
 
-- Custom YOLOv9 model trained on our own real-rod photos, one class: `defected`.
+- Custom YOLOv9 model trained on our own real piston-rod photos, one class: `defected`.
 - Runs on **CPU only**, with saved boxes, labels and confidence scores.
 - Confidence and NMS thresholds can be tuned from the Settings page.
 
 <p align="center">
-  <img src="assets/defect_detection.jpg" width="75%" alt="YOLOv9 defect detection on metal rods">
+  <img src="assets/defect_detection.jpg" width="75%" alt="YOLOv9 defect detection on piston rods">
   <br><em>Detected defects on real rods (confidence 0.66 – 0.82).</em>
 </p>
 
@@ -105,7 +105,7 @@ flowchart LR
 ## 🗂️ Project structure
 
 ```
-vision-nexus/
+piston-defects-identification/
 ├── backend/                      # Python FastAPI server (port 8000)
 │   ├── main.py
 │   ├── requirements.txt
@@ -129,8 +129,8 @@ vision-nexus/
 **Needs:** Python 3.10+, Node.js 16+, Git
 
 ```bash
-git clone https://github.com/AYSHA0021/vision-nexus.git
-cd vision-nexus
+git clone https://github.com/AYSHA0021/piston-defects-identification.git
+cd piston-defects-identification
 
 # Windows
 setup.bat
